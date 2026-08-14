@@ -73,13 +73,17 @@ The library is loaded in "index.html":
 
 The requested precision is configured dynamically:
 
+```js
 Decimal.set({
     precision: digits + 10
 });
+```
 
 The calculator then calculates π using:
 
+```js
 const pi = Decimal.acos(-1);
+```
 
 Extra precision is used internally to reduce rounding problems.
 
@@ -99,7 +103,9 @@ For extremely large calculations, a specialised π implementation using algorith
 
 The Copy π button uses the browser's Clipboard API:
 
+```js
 navigator.clipboard.writeText(result.value);
+```
 
 After successfully copying the result, the button temporarily changes to:
 
@@ -109,7 +115,9 @@ Copied!
 
 The calculator uses the browser's high-resolution timer:
 
+```js
 performance.now()
+```
 
 The result is displayed in milliseconds for very fast calculations and seconds for longer calculations.
 
@@ -137,15 +145,19 @@ For completely offline use, download "decimal.min.js" and place it inside the pr
 
 The structure would then become:
 
+```text
 Pi Calculator/
 ├── index.html
 ├── style.css
 ├── script.js
 └── decimal.min.js
+```
 
 Then replace the CDN script with:
 
+```html
 <script src="decimal.min.js"></script>
+```
 
 # Future Improvements
 
