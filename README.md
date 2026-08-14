@@ -58,6 +58,9 @@ Calculated 100 digits in 0.02 seconds
 
 The calculation time depends on your device and browser.
 
+# 🔴 Live Demo
+- __[Decimal.js Pi Calculator](https://thatonehtmlguy.github.io/Decimal.js-Pi-Calculator/)__
+
 # Decimal.js
 
 This project uses Decimal.js to perform arbitrary-precision decimal calculations.
