@@ -67,7 +67,9 @@ This project uses Decimal.js to perform arbitrary-precision decimal calculations
 
 The library is loaded in "index.html":
 
+```html
 <script src="https://cdnjs.cloudflare.com/ajax/libs/decimal.js/10.4.3/decimal.min.js"></script>
+```
 
 The requested precision is configured dynamically:
 
