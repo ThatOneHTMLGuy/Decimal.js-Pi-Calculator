@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>π Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Decimal.js -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/decimal.js/10.4.3/decimal.min.js">
+    </script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>π Calculator</h1>
+
+        <div class="input-section">
+
+            <input
+                id="digits"
+                type="number"
+                min="1"
+                placeholder="Enter number of digits"
+            >
+
+            <button id="calculate">
+                Calculate π
+            </button>
+
+        </div>
+
+        <div id="status">
+            Enter the number of digits you want to calculate.
+        </div>
+
+        <textarea
+            id="result"
+            readonly
+            placeholder="Your calculated π will appear here..."
+        ></textarea>
+
+        <button id="copy">
+            Copy π
+        </button>
+
+    </main>
+
+    <script src="pi.js"></script>
+
+</body>
+</html>
